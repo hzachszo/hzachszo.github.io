@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51每日挑战赛回家的路_城市通勤挑战玩法_每日打卡路线分享</title>
+<meta name="description" content="51每日挑战赛回家的路：每天一条主题回家路线，记录通勤打卡、路线攻略与城市漫游任务，参与每日挑战赛赢取积分奖励。">
+<meta name="keywords" content="51每日挑战赛,回家的路,每日挑战赛回家的路,通勤挑战,城市漫游,每日打卡">
+<meta name="theme-color" content="#1f4e79">
+<link rel="canonical" href="https://www.51homeway.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51每日挑战赛回家的路",
+  "url": "https://www.51homeway.example/",
+  "description": "51每日挑战赛回家的路，是围绕城市通勤与日常漫游设计的每日挑战活动平台，提供主题路线、打卡玩法与路线分享。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51homeway.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51每日挑战赛回家的路",
+  "url": "https://www.51homeway.example/",
+  "areaServed": "中国",
+  "slogan": "每天一条回家的路，每天都有一点新发现"
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7bb5;
+  --brand-3:#4fa3d1;
+  --accent:#f0a12e;
+  --accent-soft:#fff3df;
+  --ink:#152232;
+  --ink-2:#3c4b5c;
+  --line:#dfe7ef;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(21,34,50,.08);
+  --shadow-hover:0 14px 38px rgba(31,78,121,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+nav.mainnav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav.mainnav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;
+}
+nav.mainnav a:hover{background:#eaf3fa;color:var(--brand);text-decoration:none}
+nav.mainnav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;
+  border-radius:12px;cursor:pointer;font-size:1.2rem;color:var(--brand);line-height:1;
+}
+@media (max-width:860px){
+  .burger{display:block}
+  nav.mainnav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;padding:.6rem .9rem 1rem}
+  nav.mainnav a{padding:.7rem .8rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12365a 0%,#1f4e79 45%,#2f7bb5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(240,161,46,.30),transparent 42%),
+             radial-gradient(circle at 12% 88%,rgba(79,163,209,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.35;margin:.6rem 0 .9rem;font-weight:800}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:1px;
+}
+.hero p.lead{font-size:1.02rem;color:#e2eefb;margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  padding:.78rem 1.45rem;border-radius:999px;font-size:.98rem;font-weight:700;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#40290a;box-shadow:0 8px 22px rgba(240,161,46,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(240,161,46,.42);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1rem;box-shadow:0 18px 40px rgba(4,18,34,.28);
+}
+.hero-figure figcaption{font-size:.82rem;color:#cfe3f5;margin-top:.6rem;text-align:center}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.6rem}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.65rem .5rem;text-align:center}
+.hero-stats b{display:block;font-size:1.22rem;color:#ffd797}
+.hero-stats span{font-size:.78rem;color:#d8e8f6}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;padding:2rem 0 2.6rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+}
+
+/* generic section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{margin-bottom:1.6rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .5rem;color:var(--brand);font-weight:800;
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+}
+.sec-head h2::before{content:"";width:6px;height:1.15em;border-radius:3px;background:linear-gradient(var(--brand),var(--brand-3))}
+.sec-head p{margin:0;color:var(--ink-2);max-width:60em}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* challenge cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.challenge-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.challenge-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c4dcee}
+.challenge-card figure{margin:0;overflow:hidden;background:#e8f1f8}
+.challenge-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.challenge-card:hover img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--ink);line-height:1.5}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.5rem}
+.tag{
+  font-size:.74rem;padding:.16rem .58rem;border-radius:999px;
+  background:#eaf3fa;color:var(--brand);font-weight:600;border:1px solid #d5e7f5;
+}
+.tag.warm{background:var(--accent-soft);color:#8a5a08;border-color:#f6dfb8}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.meta-actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.3rem .68rem;font-size:.8rem;color:var(--ink-2);font-family:inherit;font-weight:600;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);background:#f2f9fe}
+.icon-btn.liked{background:#fdeaea;border-color:#f3b6b6;color:#c62828}
+.icon-btn.faved{background:var(--accent-soft);border-color:#f0cf9b;color:#8a5a08}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar label{font-size:.9rem;font-weight:700;color:var(--brand)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.9rem;
+  font-family:inherit;min-width:min(220px,45vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-3)}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand-2);color:#fff;padding:.42rem 1.1rem;
+  font-size:.88rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand)}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* how it works */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:box-shadow .2s ease,transform .2s ease;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.step h3{margin:.7rem 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split h3{color:var(--brand);font-size:1.16rem;margin:0 0 .5rem}
+.split p{color:var(--ink-2);font-size:.95rem;margin:0 0 .8rem}
+.checklist{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.45rem}
+.checklist li{padding-left:1.7rem;position:relative;font-size:.93rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:#e2f2e5;color:#2f7d46;font-size:.75rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:60em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);background:#f6fbfe}
+.faq-q .arrow{transition:transform .22s ease;color:var(--brand-2);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* community */
+.community{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:12px;padding:1.1rem;transition:box-shadow .2s ease;
+}
+.quote:hover{box-shadow:var(--shadow)}
+.quote p{margin:0 0 .7rem;font-size:.93rem;color:var(--ink-2)}
+.quote footer{font-size:.82rem;color:#6b7c8d;display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(115deg,#12365a,#1f4e79 55%,#2f7bb5);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);text-align:center;box-shadow:0 18px 44px rgba(18,54,90,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.85rem)}
+.cta-band p{margin:0 auto 1.3rem;max-width:46em;color:#dbeaf8;font-size:.96rem}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#0f2a44;color:#c8d9e9;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#b9cfe2;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;margin:.3rem 0;color:#a9c0d4}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fa8bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#152232;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 28px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,25,42,.55);display:none;z-index:130;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;width:min(460px,100%);box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:.6}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.1rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.btn-sm{padding:.5rem 1.1rem;font-size:.88rem;border-radius:999px}
+.btn-soft{background:#eaf3fa;color:var(--brand);border:1px solid #cfe3f2}
+.btn-soft:hover{background:#dcecf8}
+#topBtn{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 10px 24px rgba(31,78,121,.35);z-index:90;
+}
+#topBtn.show{display:block}
+#topBtn:hover{background:var(--brand-2)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51每日挑战赛回家的路 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51每日挑战赛回家的路</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#challenges">今日挑战</a></li>
+        <li><a href="#playbook">参与流程</a></li>
+        <li><a href="#routes">路线图鉴</a></li>
+        <li><a href="#community">路线分享</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">每日一条 · 城市回家路线</span>
+        <h1>51每日挑战赛回家的路，让每天的通勤变成一场小小发现</h1>
+        <p class="lead">把熟悉的回家路，重新走一遍。51每日挑战赛回家的路每天发布一条主题路线：避开拥堵、路过烟火、顺道打卡，把下班后的半个小时还给生活。不用长途远行，地铁口就在起点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#challenges">查看今日挑战</a>
+          <a class="btn btn-ghost" href="#playbook">了解参与方式</a>
+        </div>
+        <div class="hero-stats" aria-label="平台数据概览">
+          <div><b>365</b><span>条年度主题路线</span></div>
+          <div><b>1.6万+</b><span>参与者打卡记录</span></div>
+          <div><b>120座</b><span>已开通挑战的城市</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="傍晚城市街道上人们沿着回家的路步行经过灯光亮起的老街区" loading="eager">
+        <figcaption>傍晚六点半，回家的路上正亮起第一盏灯。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="challenges" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>今日与本周挑战赛</h2>
+        <p>每条挑战都对应一段真实可走的回家路线，标注难度、时长与沿途看点。点击收藏或点赞，系统会记下你感兴趣的路线类型，后续推送更贴近日常的推荐。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput">筛选线路</label>
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="地铁">地铁沿线</button>
+        <button class="chip" data-tag="步行">慢行步行</button>
+        <button class="chip" data-tag="美食">美食夜市</button>
+        <button class="chip" data-tag="夜景">夜景打卡</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索路线名称或关键词" aria-label="搜索路线">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="challenge-card" data-tags="地铁 美食">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="城市地铁出站口旁的街道与傍晚行人，适合下班后走回家的路线起点" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>挑战一：地铁末站出走计划</h3>
+            <p>提前一站下车，沿辅路走回小区，途经两家老面馆与一处街角公园，全程约 2.4 公里，用时 32 分钟。</p>
+            <div class="tags"><span class="tag">地铁沿线</span><span class="tag warm">美食夜市</span><span class="tag">难度 ★★</span></div>
+            <div class="card-meta">
+              <span class="tag">今日主推</span>
+              <div class="meta-actions">
+                <button class="icon-btn like-btn" type="button" data-count="1286">♡ 1286</button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="challenge-card" data-tags="步行 夜景">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="夜晚河边步道上路灯倒映水面，适合作为回家路上的夜景步行挑战路段" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>挑战二：沿河灯带慢行道</h3>
+            <p>把回家的路交给一条滨河步道，全程坡度平缓，适合骑车或散步，途中设有三处可停留观景平台。</p>
+            <div class="tags"><span class="tag">慢行步行</span><span class="tag warm">夜景打卡</span><span class="tag">难度 ★</span></div>
+            <div class="card-meta">
+              <span class="tag">轻松完成</span>
+              <div class="meta-actions">
+                <button class="icon-btn like-btn" type="button" data-count="942">♡ 942</button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="challenge-card" data-tags="步行 美食 夜景">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="老城区夜市摊位前热气升腾的美食街区，是回家路美食挑战的核心路段" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>挑战三：夜市绕行三公里</h3>
+            <p>途中穿过两段小吃街，打卡任意两家摊位即可完成，建议错峰出行，避开晚八点的高峰人流。</p>
+            <div class="tags"><span class="tag">美食夜市</span><span class="tag">慢行步行</span><span class="tag">难度 ★★★</span></div>
+            <div class="card-meta">
+              <span class="tag">本周热门</span>
+              <div class="meta-actions">
+                <button class="icon-btn like-btn" type="button" data-count="1573">♡ 1573</button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="challenge-card" data-tags="地铁 夜景">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="高楼林立的城市商业区夜色，写字楼灯光下的回家路径与夜间打卡点" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>挑战四：写字楼灯光回家线</h3>
+            <p>从写字楼群步行至换乘站，沿途记录三栋最亮的建筑，适合晚归人群，路面平整、照明充足。</p>
+            <div class="tags"><span class="tag">地铁沿线</span><span class="tag">夜景打卡</span><span class="tag">难度 ★★</span></div>
+            <div class="card-meta">
+              <span class="tag">晚归友好</span>
+              <div class="meta-actions">
+                <button class="icon-btn like-btn" type="button" data-count="815">♡ 815</button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="challenge-card" data-tags="步行">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="树荫覆盖的居民区小路，午后阳光穿过枝叶，是适合轻量步行回家的社区街巷" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>挑战五：社区绿荫小巷串联</h3>
+            <p>把三条平行的小巷串成一条回家线路，全程约 1.8 公里，树荫覆盖率高，适合夏季午后。</p>
+            <div class="tags"><span class="tag">慢行步行</span><span class="tag">难度 ★</span></div>
+            <div class="card-meta">
+              <span class="tag">社区推荐</span>
+              <div class="meta-actions">
+                <button class="icon-btn like-btn" type="button" data-count="664">♡ 664</button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="challenge-card" data-tags="地铁 步行">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="住宅区入口处安静的巷道与共享单车，作为回家挑战的终点场景" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>挑战六：骑行加步行混搭线</h3>
+            <p>前半程骑行接驳，后半程步行回家，鼓励使用共享单车，单程约 5 公里，用时 28 分钟。</p>
+            <div class="tags"><span class="tag">地铁沿线</span><span class="tag">慢行步行</span><span class="tag">难度 ★★</span></div>
+            <div class="card-meta">
+              <span class="tag">低碳出行</span>
+              <div class="meta-actions">
+                <button class="icon-btn like-btn" type="button" data-count="1098">♡ 1098</button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的回家路线，换个关键词试试，或者切换筛选标签。</p>
+    </div>
+  </section>
+
+  <section id="playbook">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>51每日挑战赛回家的路怎么参加</h2>
+        <p>四步完成一次回家挑战：选路线、走一遍、记下看点、上传分享。不需要专业装备，一部手机就能记录，平台会根据你的完成情况累计积分。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>挑选当日路线</h3>
+          <p>每天上午更新一条主题路线，也可从图鉴中自选。系统会结合你的通勤起点与常用时段，优先推荐顺路的方案。</p>
+        </div>
+        <div class="step">
+          <h3>按自己节奏走完</h3>
+          <p>不必追求速度，重点在于沿途的观察。路线允许分段完成，当天走完即可计入打卡，雨天可选室内替代路段。</p>
+        </div>
+        <div class="step">
+          <h3>记录一个瞬间</h3>
+          <p>拍一张窗台、一个招牌或一段晚霞，配一句当时的感受。文字不必长，真实就好，系统会自动附上路线标签。</p>
+        </div>
+        <div class="step">
+          <h3>完成打卡得积分</h3>
+          <p>上传后即完成当日挑战，连续参与会有阶段奖励。积分可兑换通勤周边、路线手册与本地小店优惠。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="穿行在山间公路上的车流与远山，象征把回家路延伸为更长的生活风景" loading="lazy">
+      </figure>
+      <div>
+        <h3>回家的路，值得被认真对待一次</h3>
+        <p>大多数人每天在通勤上花费四十分钟到两个小时，却几乎没有记住沿途的样子。51每日挑战赛回家的路想做的，是把这段时间重新变成属于自己的部分——不换目的地，只换一条走法。</p>
+        <ul class="checklist">
+          <li>路线全部来自真实街区，可分段、可分日完成</li>
+          <li>标注照明情况、坡度与人流高峰，晚归也安心</li>
+          <li>每条路线配一段文字导览，说清看点在哪里</li>
+          <li>支持按地铁站、社区、商圈三种起点快速匹配</li>
+          <li>完成记录长期保存，可回看自己走过的所有归途</li>
+        </ul>
+        <p>我们相信，一条被认真走过三遍的路，会开始变得不一样：你会知道哪家店的灯最晚关，哪段路的梧桐最密，哪一站下车风最大。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>路线图鉴与主题分类</h2>
+        <p>把回家的路拆成几种主题，按当天的心情挑选。不同主题对应不同的耗时与强度，适合不同下班时间的你。</p>
+      </div>
+      <div class="card-grid">
+        <article class="challenge-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="城市十字路口车流与信号灯，代表沿主干道回家的快捷通行主题路线" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>快捷通行型</h3>
+            <p>以最快到家为目标，路线避开施工与拥堵，适合加班后的深夜。全程平均 20 分钟以内，照明与监控覆盖完整。</p>
+            <div class="tags"><span class="tag">省时</span><span class="tag">夜归</span></div>
+          </div>
+        </article>
+        <article class="challenge-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="笔记本电脑与街区地图并列的桌面场景，用于规划回家路线的主题图鉴示意" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>探索发现型</h3>
+            <p>绕行两千到三千米，穿过老街、书店与花市，适合天还亮的季节。路线附带三个可选停留点，每处停留约五分钟。</p>
+            <div class="tags"><span class="tag">探索</span><span class="tag">白天</span></div>
+          </div>
+        </article>
+        <article class="challenge-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="傍晚街道上奔跑的行人与自行车，适合周末家庭同行的回家主题路线" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>亲子同行型</h3>
+            <p>路面平整、红绿灯少，适合带着孩子步行回家。沿线设有两处可休息的长椅与一家便利店，全程约 1.5 公里。</p>
+            <div class="tags"><span class="tag">家庭</span><span class="tag">安全</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>参与者怎么走、怎么说</h2>
+        <p>来自不同城市的参与者把平凡的回家路写成了小小的日记。以下内容整理自挑战赛的路线分享区，可作为选路线时的参考。</p>
+      </div>
+      <div class="community">
+        <blockquote class="quote">
+          <p>第一次提前一站下车，才发现自己住的街区原来有一条种满银杏的路。走慢一点，三十分钟的路竟然也不觉得长。</p>
+          <footer><span>林女士 · 通勤 42 分钟</span><button class="icon-btn like-btn" type="button" data-count="318">♡ 318</button></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>夜市那条线建议周二去，人少摊子全开。我一般买一份手抓饼打包，边走边吃，到家刚好不烫。</p>
+          <footer><span>周先生 · 夜市绕行线</span><button class="icon-btn like-btn" type="button" data-count="276">♡ 276</button></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>加班到十点最怕走黑路，快捷通行型那几条标注得很细，哪段有便利店、哪段有保安亭都写清楚了，很实用。</p>
+          <footer><span>何同学 · 夜归打卡 86 天</span><button class="icon-btn like-btn" type="button" data-count="452">♡ 452</button></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>带孩子参加了三次亲子同行线，孩子现在会主动数红绿灯，还说要把一路的树叶收集起来做成册子。</p>
+          <footer><span>陈女士 · 亲子路线</span><button class="icon-btn like-btn" type="button" data-count="203">♡ 203</button></footer>
+        </blockquote>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-primary btn-sm" id="shareBtn" type="button">分享本页给同路人</button>
+        <button class="btn btn-soft btn-sm" id="copyBtn" type="button">复制链接</button>
+        <button class="btn btn-soft btn-sm" id="joinBtn" type="button">投稿我的回家路</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于回家路挑战的常见问题</h2>
+        <p>以下是新参与者最常提出的问题，涉及参与方式、路线安全与积分规则。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">参加51每日挑战赛回家的路需要报名费吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">无需任何费用。注册账号后即可选择当日路线参与，完成打卡后自动累计积分，所有路线与文字导览均免费开放。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每天必须走完全程才算完成吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">不必。路线支持分段完成，同一天内走完剩余路段即可计入当日打卡；如果当天时间不够，也可以在次日补完同一路线。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下班很晚，路线的安全性有保障吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">每条路线都会标注照明状况、沿途便利店与保安岗位置，并给出夜间替代方案。建议晚归时优先选择快捷通行型路线，并将行程分享给家人。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">积分可以用来做什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">积分可兑换通勤周边、路线手册与本地小店优惠。连续参与达到一定天数，还会解锁限定版的年度回家路线集。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我所在的城市还没有路线怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">可在投稿入口提交你常走的一段路，内容通过整理后即会加入图鉴。目前已开通一百二十座城市，每周仍在新增。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>今天下班，换一条路回家</h2>
+        <p>不用请假，不用远行，不必准备装备。打开51每日挑战赛回家的路，挑一条顺路的路线，走一走吧。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#challenges">立即查看今日挑战</a>
+          <button class="btn btn-ghost" id="ctaJoin" type="button">投稿我的回家路</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51每日挑战赛回家的路</h4>
+        <p>一个围绕城市通勤与日常漫游设计的每日挑战活动平台。每天一条主题回家路线，记录你在城市里走过的每一段归途。</p>
+        <p>更新日期：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>路线图鉴</h4>
+        <ul>
+          <li><a href="#challenges">今日挑战</a></li>
+          <li><a href="#routes">主题分类</a></li>
+          <li><a href="#routes">快捷通行型</a></li>
+          <li><a href="#routes">探索发现型</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与指南</h4>
+        <ul>
+          <li><a href="#playbook">参与流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">路线分享</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#community">投稿入口</a></li>
+          <li><a href="#faq">路线纠错</a></li>
+          <li><a href="#community">分享给朋友</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51每日挑战赛回家的路 · 每日挑战，安全出行</span>
+      <span>关键词：51每日挑战赛回家路线 · 通勤挑战 · 城市漫游打卡</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿我的回家路</h3>
+    <p>把你常走的一段回家路告诉我们：起点、沿途看点、大约耗时。整理后它可能会出现在路线图鉴中，被更多同路人看到。</p>
+    <input type="text" id="submitInput" placeholder="例如：地铁三号线某站 → 老城区夜市 → 家" aria-label="投稿路线描述" style="width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;margin-bottom:1rem">
+    <div class="modal-actions">
+      <button class="btn btn-soft btn-sm" id="modalCancel" type="button">再想想</button>
+      <button class="btn btn-primary btn-sm" id="modalOk" type="button">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        base = base - 1;
+        btn.textContent = '♡ ' + base;
+      } else {
+        btn.classList.add('liked');
+        base = base + 1;
+        btn.textContent = '♥ ' + base;
+        showToast('已点赞，谢谢你喜欢这条回家的路');
+      }
+      btn.dataset.count = base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('faved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，稍后可在通勤推荐中查看');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .challenge-card');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(cards.length){
+      var kw = (searchInput.value || '').trim();
+      showToast(kw ? '已按“' + kw + '”筛选路线' : '已显示全部路线');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  var submitInput = document.getElementById('submitInput');
+  function openModal(){
+    mask.classList.add('show');
+    setTimeout(function(){ submitInput.focus(); }, 60);
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('joinBtn').addEventListener('click', openModal);
+  document.getElementById('ctaJoin').addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    var v = (submitInput.value || '').trim();
+    closeModal();
+    if(v){
+      showToast('投稿已收到，我们会尽快整理这条路');
+      submitInput.value = '';
+    } else {
+      showToast('请先简单描述一下你的回家路');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 复制链接 / 分享 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：快把这条回家的路发给同行的人');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
